@@ -8,12 +8,12 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get">
+<form method="get" class="uk-form-small">
   <div>
     <div uk-grid>
       <div class="uk-width-1-2">
         <div class="uk-card uk-card-default uk-card-body">
-          <div class="uk-margin">
+          <div class="uk-margin-small">
             <label for="txt-thtext" class="uk-form-label">Post Text</label>
 
             <textarea
@@ -21,14 +21,14 @@
               id="txt-thtext"
               class="uk-textarea"
               placeholder="your post body"
-              rows="8"
+              rows="4"
               onkeyup="createThreadsLink()"
             >
 Use this form to generate an email message link. Check the preview: everything works as you type.</textarea
             >
           </div>
 
-          <div class="uk-margin">
+          <div class="uk-margin-small">
             <label for="txt-thurl" class="uk-form-label">URL to Share</label>
 
             <input
@@ -43,41 +43,41 @@ Use this form to generate an email message link. Check the preview: everything w
             />
           </div>
 
-          <div class="uk-margin uk-text-right">
-            <button type="clear" class="uk-button uk-button-primary">
-              Clear
-            </button>
-          </div>
         </div>
       </div>
 
       <div class="uk-width-1-2">
         <div class="uk-card uk-card-default uk-card-body">
-          <div class="uk-card-title">Preview</div>
-
+         
           <div
-            class="uk-margin uk-text-bold uk-text-block"
-            id="dv-threads-output"
-          ></div>
+            class="uk-margin uk-text-bold uk-text-block uk-text-small"
+            id="dv-threads-output"></div>
 
-          <p>
-            <a
+            <div uk-grid>
+
+              <div class="uk-width-1-2">
+                <a
+                href="#"
+                id="btn-threads-test"
+                target="_blank"
+                class="uk-text-bold uk-width-1-1"
+                uk-tooltip="Test (opens in new tab)"
+                ><i uk-icon="icon:link; ratio:0.8"></i></a>
+              </div>
+
+              <div class="uk-width-1-2 uk-text-right">
+                <a
               href="#"
-              id="btn-threads-test"
-              target="_blank"
-              class="uk-text-bold"
-              >Test</a
-            >
-            |
-            <a
-              href="#"
-              class="uk-text-bold"
+              class="uk-text-bold uk-width-1-1"
               id="btn-threads-copy"
               data-val=""
               onclick="initCopyToClipboard()"
-              >Copy to Clipboard</a
-            >
-          </p>
+              uk-tooltip="Copy to clipboard"
+              ><i uk-icon="icon:copy; ratio:0.8"></i></a>
+              </div>
+
+            </div>
+
         </div>
       </div>
     </div>

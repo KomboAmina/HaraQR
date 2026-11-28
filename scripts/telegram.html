@@ -8,12 +8,12 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get">
-  <div class="uk-padding">
+<form method="get" class="uk-form-small">
+  <div>
     <div uk-grid>
-      <div class="uk-width-1-3">
+      <div class="uk-width-1-2">
         <div class="uk-card uk-card-default uk-card-body">
-          <div class="uk-margin">
+          <div class="uk-margin-small">
             <label for="txt-telurl" class="uk-form-label">URL to Share</label>
 
             <input
@@ -28,8 +28,8 @@
             />
           </div>
 
-          <div class="uk-margin">
-            <label for="txt-body" class="uk-form-label">Text (optional)</label>
+          <div class="uk-margin-small">
+            <label for="txt-teltext" class="uk-form-label">Text (optional)</label>
 
             <textarea
               name="txt-teltext"
@@ -43,53 +43,60 @@ Generate a Telegram chat link with this form. Use the preview to test your outpu
             >
           </div>
 
-          <div class="uk-margin uk-text-right">
-            <button type="clear" class="uk-button uk-button-primary">
-              Clear
-            </button>
-          </div>
         </div>
       </div>
 
-      <div class="uk-width-2-3">
-        <div class="uk-card uk-card-default uk-card-body">
-          <div class="uk-card-title uk-margin-bottom">Preview</div>
+      <div class="uk-width-1-2">
+        <div class="uk-card uk-card-default uk-card-body uk-padding-remove-top">
 
-          <div uk-grid>
-            <div class="uk-width-1-2">
-              <div class="uk-margin" id="dv-telqr"></div>
-            </div>
+          <ul class="uk-tab uk-child-width-expand" 
+              data-uk-tab="{connect:'#tel-tabs'}"
+              uk-tab>
+                <li class="uk-active"><a href="#">QR</a></li>
+                <li><a href="#">URL</a></li>
+              </ul>
 
-            <div class="uk-width-1-2">
-              <div
-                class="uk-text-block uk-text-bold uk-margin"
-                id="dv-tellabel"
-              ></div>
+              <div id="tel-tabs" class="uk-switcher">
+                <li>
+                  <div class="uk-margin" id="dv-telqr"></div>
+                  <p class="uk-text-bold uk-text-small">Right-click the QR code to save the image to your device.</p>
+                </li>
+                <li>
+                  <div
+                class="uk-text-block uk-text-bold uk-margin uk-text-small"
+                id="dv-tellabel"></div>
 
               <div class="uk-hidden" id="dv-telcopy"></div>
 
               <div class="uk-text-block uk-text-bold" id="dv-tellink"></div>
 
-              <p>
-                <a
-                  href="#"
-                  id="btn-telegram-test"
-                  target="_blank"
-                  class="uk-text-bold"
-                  >Test</a
-                >
-                |
-                <a
-                  href="#"
-                  class="uk-text-bold"
-                  id="btn-telegram-copy"
-                  data-val=""
-                  onclick="initCopyToClipboard()"
-                  >Copy to Clipboard</a
-                >
-              </p>
-            </div>
-          </div>
+                  <div uk-grid>
+
+                    <div class="uk-width-1-2">
+                      <a
+                      href="#"
+                      id="btn-telegram-test"
+                      target="_blank"
+                      class="uk-text-bold uk-width-1-1"
+                      uk-tooltip="Test (opens in new tab)"
+                      ><i uk-icon="icon:link; ratio:0.8"></i></a>
+                    </div>
+
+                    <div class="uk-width-1-2 uk-text-right">
+                       <a
+                        href="#"
+                        class="uk-text-bold uk-width-1-1"
+                        id="btn-telegram-copy"
+                        data-val=""
+                        onclick="initCopyToClipboard()"
+                        uk-tooltip="Copy to clipboard"
+                        ><i uk-icon="icon:copy; ratio:0.8"></i></a>
+                    </div>
+
+                  </div>
+
+                </li>
+              </div>
         </div>
       </div>
     </div>

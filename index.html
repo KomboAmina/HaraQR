@@ -15,10 +15,8 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- UIkit CSS -->
     <link rel="stylesheet" href="public/uikit/css/uikit.min.css" />
 
-    <!-- UIkit JS -->
     <script src="public/uikit/js/uikit.min.js"></script>
 
     <script src="public/uikit/js/uikit-icons.min.js"></script>
@@ -26,7 +24,7 @@
     <link rel="stylesheet" href="public/styles.css" type="text/css" />
   </head>
 
-  <body>
+  <body style="width:800px; height:600px;">
     <!--[if lt IE 7]>
       <p class="browsehappy">
         You are using an <strong>outdated</strong> browser. Please
@@ -37,66 +35,35 @@
     <main>
       <div>
         <ul
-          class="uk-tab uk-child-width-expand"
-          data-uk-tab="{connect:'#main-tabs'}"
+          class="uk-tab uk-child-width-expand uk-margin-remove-bottom"
+          uk-tab="{connect:'#main-tabs'}; animation: uk-animation-fade"
           uk-tab
         >
-          <li class="uk-active"><a href="">QR Code</a></li>
-          <li><a href="">Email</a></li>
-          <li><a href="">Social</a></li>
-          <li><a href="">Help</a></li>
-          <li><a href="">Privacy</a></li>
-          <li><a href="">About</a></li>
+          <li class="uk-active"><a href="#tb-qr">QR Code</a></li>
+          <li><a href="#tb-email">Email</a></li>
+          <li><a href="#tb-social">Social</a></li>
+          <li><a href="#tb-help">Help</a></li>
+          <li><a href="#tb-privacy">Privacy</a></li>
+          <li><a href="#tb-about">About</a></li>
         </ul>
-        <ul id="main-tabs" class="uk-switcher uk-margin">
-          <li class="uk-padding">
-            <!--<a href="#" id="autoplayer" data-uk-switcher-item="next"></a>-->
-            <embed
-              src="scripts/qr.html"
-              type="text/html"
-              width="100%"
-              height="500px"
-            />
+        <ul id="main-tabs" class="uk-switcher">
+          <li><a id="tb-qr"></a>
+            <iframe src="scripts/qr.html" width="100%" height="460px"></iframe>
           </li>
-          <li class="uk-padding">
-            <embed
-              src="scripts/email.html"
-              type="text/html"
-              width="100%"
-              height="500px"
-            />
+          <li><a id="tb-email"></a>
+             <iframe src="scripts/email.html" width="100%" height="440px"></iframe>
           </li>
-          <li class="uk-padding">
-            <embed
-              src="scripts/social.html"
-              type="text/html"
-              width="100%"
-              height="750px"
-            />
+          <li><a id="tb-social"></a>
+             <iframe src="scripts/social.html" width="100%" height="440px"></iframe>
           </li>
-          <li>
-            <embed
-              src="scripts/help.html"
-              type="text/html"
-              width="100%"
-              height="750px"
-            />
+          <li><a id="tb-help"></a>
+             <iframe src="scripts/help.html" width="100%" height="440px"></iframe>
           </li>
-          <li>
-            <embed
-              src="scripts/privacy.html"
-              type="text/html"
-              width="100%"
-              height="750px"
-            />
+          <li><a id="tb-privacy"></a>
+             <iframe src="scripts/privacy.html" width="100%" height="440px"></iframe>
           </li>
-          <li>
-            <embed
-              src="scripts/about.html"
-              type="text/html"
-              width="100%"
-              height="750px"
-            />
+          <li><a id="tb-about"></a>
+             <iframe src="scripts/about.html" width="100%" height="440px"></iframe>
           </li>
         </ul>
       </div>

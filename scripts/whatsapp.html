@@ -1,18 +1,16 @@
-<!-- UIkit CSS -->
 <link rel="stylesheet" href="../public/uikit/css/uikit.min.css" />
 
 <link rel="stylesheet" href="../public/styles.css" type="text/css" />
 
-<!-- UIkit JS -->
 <script src="../public/uikit/js/uikit.min.js"></script>
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get">
+<form method="get" id="fm-whatsapp" class="uk-form-small">
   <div uk-grid>
-    <div class="uk-width-1-3">
+    <div class="uk-width-1-2">
       <div class="uk-card uk-card-default uk-card-body">
-        <div class="uk-margin">
+        <div class="uk-margin-small">
           <label for="txt-number" class="uk-form-label">Phone Number</label>
 
           <input
@@ -27,7 +25,7 @@
           />
         </div>
 
-        <div class="uk-margin">
+        <div class="uk-margin-small">
           <label for="txt-body" class="uk-form-label">Message Body</label>
 
           <textarea
@@ -42,26 +40,31 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
           >
         </div>
 
-        <div class="uk-margin uk-text-right">
-          <button type="clear" class="uk-button uk-button-primary">
-            Clear
-          </button>
-        </div>
       </div>
     </div>
-    <div class="uk-width-2-3">
-      <div class="uk-card uk-card-default uk-card-body">
-        <div>
-          <div class="uk-card-title uk-margin-bottom">Preview</div>
+    <div class="uk-width-1-2">
+      <div class="uk-card uk-card-default uk-card-body uk-padding-remove-top">
+        <div uk-tooltip="Preview">
 
           <div uk-grid>
-            <div class="uk-width-1-2">
-              <div class="uk-margin" id="dv-qr"></div>
-            </div>
+            <div class="uk-width-1-1">
 
-            <div class="uk-width-1-2">
-              <div
-                class="uk-text-block uk-text-bold uk-margin"
+              <ul class="uk-tab uk-child-width-expand" 
+              data-uk-tab="{connect:'#what-tabs'}"
+              uk-tab>
+                <li class="uk-active"><a href="#">QR</a></li>
+                <li><a href="#">URL</a></li>
+              </ul>
+
+              <div id="what-tabs" class="uk-switcher">
+
+                <li><div class="uk-margin" id="dv-qr"></div>
+                <p class="uk-text-bold uk-text-small">Right-click the QR code to save the image to your device.</p>
+                </li>
+
+                <li>
+                   <div
+                class="uk-text-block uk-text-bold uk-margin uk-text-small"
                 id="dv-label"
               ></div>
 
@@ -69,25 +72,45 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
 
               <div class="uk-text-block uk-text-bold" id="dv-link"></div>
 
-              <p>
-                <a
+              <div uk-grid>
+
+                <div class="uk-width-1-3">
+
+                  <a
                   href="#"
                   id="btn-whatsapp-test"
                   target="_blank"
-                  class="uk-text-bold"
-                  >Test</a
+                  class="uk-text-bold uk-width-1-1"
+                  uk-tooltip="Test link (opens in new tab)"
+                  ><i uk-icon="icon:link; ratio:0.8"></i></a
                 >
-                |
-                <a
+
+                </div>
+
+                <div class="uk-width-1-3"></div>
+
+                <div class="uk-width-1-3 uk-text-right">
+                  <a
                   href="#"
                   class="uk-text-bold"
                   id="btn-email-copy"
                   data-val=""
                   onclick="initCopyToClipboard()"
-                  >Copy to Clipboard</a
+                  uk-tooltip="Copy to clipboard"
+                  ><i uk-icon="icon: copy; ratio:0.8"></i></a
                 >
-              </p>
+                </div>
+
+              </div>
+
+                </li>
+
+              </div>
+
+              
             </div>
+
+            
           </div>
         </div>
       </div>
@@ -159,5 +182,10 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
     var content = document.getElementById("dv-copy").innerHTML;
 
     copyToClipboard(content);
+  }
+
+  function initFormClear() {
+    clearForm("fm-whatsapp");
+    createWhatsAppLink();
   }
 </script>
