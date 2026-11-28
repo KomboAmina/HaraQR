@@ -1,11 +1,81 @@
-<link rel="stylesheet" href="../public/flowbite.min.css" type="text/css" />
+<!-- UIkit CSS -->
+<link rel="stylesheet" href="../public/uikit/css/uikit.min.css" />
 
 <link rel="stylesheet" href="../public/styles.css" type="text/css" />
-help stuff here.
-<ol>
-  <li>qr code help</li>
-  <li>email help</li>
-  <li>social media help</li>
-</ol>
 
-<script src="../public/flowbite.min.js" type="text/javascript"></script>
+<!-- UIkit JS -->
+<script src="../public/uikit/js/uikit.min.js"></script>
+
+<script src="../public/uikit/js/uikit-icons.min.js"></script>
+
+<section class="uk-padding">
+
+<ul class="uk-accordion-default" uk-accordion>
+    <li >
+        <a class="uk-accordion-title" href>Quick Start <span uk-accordion-icon></a>
+        <div class="uk-accordion-content">
+            <ol>
+            <li>Choose one of the top tabs: QR Code, Email or Social.</li>
+            <li>Type or paste your desired content into the forms.</li>
+            <li>Test the output or copy it to your clipboard.</li>
+            </ol>
+        </div>
+    </li>
+    <li class="uk-open">
+        <a class="uk-accordion-title" href>QR Code <span uk-accordion-icon></a>
+        <div class="uk-accordion-content">
+            <p>To generate a QR Code, use the form in the "QR Code" tab.</p>
+            <ol>
+              <li>Type or paste your text in the form. A code is generated in real time.</li>
+              <li>The text cannot be more that 7089 characters long, including spaces.</li>
+              <li>Right-click the generated QR code image and choose to copy or save it to your device.</li>
+            </ol>
+        </div>
+    </li>
+    <li>
+        <a class="uk-accordion-title" href>Email <span uk-accordion-icon></a>
+        <div class="uk-accordion-content">
+            <p>To generate an email link, use the form in the "Email" tab.</p>
+            <ol>
+              <li>For multiple recipients, Ccs or BCcs, seperate each email address with a comma.</li>
+              <li>Cc and Bcc are optional fields.</li>
+              <li>The subject cannot be more than 255 characters long (including spaces).</li>
+              <li>The form generates a link preview in real time.</li>
+              <li>Copy the preview link to your clipboard or test it.</li>
+              <li>Clicking the "test" button will open your default mail client.</li>
+            </ol>
+        </div>
+    </li>
+    <li>
+        <a class="uk-accordion-title" href>Social <span uk-accordion-icon></a>
+        <div class="uk-accordion-content">
+            <p>Generate share links and QR codes for social media actions.</p>
+            <ol>
+              <li>Click the "Social" tab.</li>
+              <li>Choose a platform from the menu on the left.</li>
+              <li>Generate a QR code and/or link.</li>
+            </ol>
+        </div>
+    </li>
+     <li>
+        <a class="uk-accordion-title" href>Troubleshooting<span uk-accordion-icon></a>
+        <div class="uk-accordion-content">
+          <h3>QR Code is too dense/won't scan</h3>
+            <p>Shorten your URL or remove unneccessary tracking parameters.</p>
+            <h3>Clicking the "Test" button in the email tab does nothing</h3>
+            <p>The generated email link opens to your default mail client.</p>
+            <p>Set a default mail client in your browser/device to continue.</p>
+            <h3>Special characters broke my share link</h3>
+            <p>HaraQR encodes URIs by changing special characters.</p>
+            <p>Remove special characters or use better encoding for your content.</p>
+        </div>
+    </li>
+</ul>
+
+</section>
+
+<script src="../public/qrcodejs/jquery.min.js" type="text/javascript"></script>
+
+<script src="../public/qrcodejs/qrcode.min.js" type="text/javascript"></script>
+
+<script src="../public/scripts.js" type="text/javascript"></script>
