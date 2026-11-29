@@ -8,7 +8,7 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get" class="uk-form-small">
+<form method="get">
   <div class="uk-padding">
     <ul class="uk-accordion-default" uk-accordion>
       <li class="uk-open" id="acc-fb">
@@ -16,7 +16,7 @@
           ><i uk-icon="icon:facebook"></i> Facebook Share <span uk-accordion-icon></a></a
         >
         <div class="uk-accordion-content">
-          <div uk-grid>
+          <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
             <div class="uk-width-1-2">
               <div class="uk-card uk-card-default uk-card-body">
                 <div class="uk-margin-small">
@@ -33,7 +33,7 @@
                     value="https://www.example.com"
                     onkeyup="generateFBShareLink()"
                   />
-                  <p class="uk-text-bold uk-text-small">Copy the link in full.</p>
+                  <p class="uk-text-bold ">Copy the link in full.</p>
                 </div>
                
               </div>
@@ -41,18 +41,18 @@
             <div class="uk-width-1-2">
               <div class="uk-card uk-card-default uk-card-body">
 
-                <div class="uk-text-block uk-text-bold uk-text-small" id="dv-fb-output"></div>
+                <div class="uk-text-block uk-text-bold " id="dv-fb-output"></div>
 
-                <div uk-grid>
+                <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
 
                   <div class="uk-width-1-2">
                     <a
                       href="#test"
                       target="_blank"
                       id="btn-fb-test"
-                      class="uk-text-bold"
+                      class="uk-button uk-button-link"
                       uk-tooltip="Test (copy to clipboard)"
-                      ><i uk-icon="icon: link; ratio: 0.8"></i></a
+                      ><i uk-icon="icon: link;"></i></a
                     >
                   </div>
 
@@ -62,9 +62,9 @@
                     id="btn-fb-copy"
                     onclick="initCopyButton('btn-fb-copy')"
                     data-val=""
-                    class="uk-text-bold"
+                    class="uk-button uk-button-link"
                     uk-tooltip="Copy to clipboard"
-                    ><i uk-icon="icon: copy; ratio: 0.8"></i></a
+                    ><i uk-icon="icon: copy;"></i></a
                   >
                   </div>
 
@@ -83,7 +83,7 @@
           ><i uk-icon="icon:commenting"></i> Facebook Messenger <span uk-accordion-icon></a></a
         >
         <div class="uk-accordion-content">
-          <div uk-grid>
+          <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
             <div class="uk-width-1-2">
               <div class="uk-card uk-card-default uk-card-body">
                 <div class="uk-margin">
@@ -101,7 +101,7 @@
                     onkeyup="generateMessengerShareLink()"
                   />
 
-                  <p class="uk-text-bold uk-text-small">Copy the full URL.</p>
+                  <p class="uk-text-bold ">Copy the full URL.</p>
                 </div>
                 
               </div>
@@ -121,9 +121,9 @@
                   href="#test"
                   target="_blank"
                   id="btn-mes-test"
-                  class="uk-text-bold uk-width-1-1"
+                  class="uk-button uk-button-link"
                   uk-tooltip="Test (opens in new tab)"
-                  ><i uk-icon="icon: link; ratio:0.8"></i></a>
+                  ><i uk-icon="icon: link;"></i></a>
                   </div>
 
                   <div class="uk-width-1-2 uk-text-right">
@@ -132,9 +132,9 @@
                   id="btn-mes-copy"
                   onclick="initCopyButton('btn-mes-copy')"
                   data-val=""
-                  class="uk-text-bold uk-width-1-1"
+                  class="uk-button uk-button-link"
                   uk-tooltip="Copy to clipboard"
-                  ><i uk-icon="icon: copy; ratio:0.8"></i></a>
+                  ><i uk-icon="icon: copy;"></i></a>
                   </div>
 
                 </div>

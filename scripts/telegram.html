@@ -8,9 +8,9 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get" class="uk-form-small">
+<form method="get">
   <div>
-    <div uk-grid>
+    <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
       <div class="uk-width-1-2">
         <div class="uk-card uk-card-default uk-card-body">
           <div class="uk-margin-small">
@@ -49,7 +49,7 @@ Generate a Telegram chat link with this form. Use the preview to test your outpu
       <div class="uk-width-1-2">
         <div class="uk-card uk-card-default uk-card-body uk-padding-remove-top">
 
-          <ul class="uk-tab uk-child-width-expand" 
+          <ul class="uk-tab uk-child-width-expand small-tabs" 
               data-uk-tab="{connect:'#tel-tabs'}"
               uk-tab>
                 <li class="uk-active"><a href="#">QR</a></li>
@@ -59,11 +59,11 @@ Generate a Telegram chat link with this form. Use the preview to test your outpu
               <div id="tel-tabs" class="uk-switcher">
                 <li>
                   <div class="uk-margin" id="dv-telqr"></div>
-                  <p class="uk-text-bold uk-text-small">Right-click the QR code to save the image to your device.</p>
+                  <p class="uk-text-bold ">Right-click the QR code to save the image to your device.</p>
                 </li>
                 <li>
                   <div
-                class="uk-text-block uk-text-bold uk-margin uk-text-small"
+                class="uk-text-block uk-text-bold uk-margin "
                 id="dv-tellabel"></div>
 
               <div class="uk-hidden" id="dv-telcopy"></div>
@@ -77,20 +77,20 @@ Generate a Telegram chat link with this form. Use the preview to test your outpu
                       href="#"
                       id="btn-telegram-test"
                       target="_blank"
-                      class="uk-text-bold uk-width-1-1"
+                      class="uk-button uk-button-link"
                       uk-tooltip="Test (opens in new tab)"
-                      ><i uk-icon="icon:link; ratio:0.8"></i></a>
+                      ><i uk-icon="icon:link;"></i></a>
                     </div>
 
                     <div class="uk-width-1-2 uk-text-right">
                        <a
                         href="#"
-                        class="uk-text-bold uk-width-1-1"
+                        class="uk-button uk-button-link"
                         id="btn-telegram-copy"
                         data-val=""
                         onclick="initCopyToClipboard()"
                         uk-tooltip="Copy to clipboard"
-                        ><i uk-icon="icon:copy; ratio:0.8"></i></a>
+                        ><i uk-icon="icon:copy;"></i></a>
                     </div>
 
                   </div>

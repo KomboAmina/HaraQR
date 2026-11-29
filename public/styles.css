@@ -1,3 +1,123 @@
+@font-face {
+  font-family: Boldonse;
+  src: url("fonts/Boldonse-Regular.ttf");
+  font-display: swap;
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: Dongle-Regular;
+  src: url("fonts/Dongle-Regular.ttf");
+  font-display: swap;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: Dongle-Bold;
+  src: url("fonts/Dongle-Bold.ttf");
+  font-display: swap;
+  font-weight: bold;
+}
+
+body{
+    background-color: #e1fabe;
+    color: #100911;
+    font-family: Dongle-Regular, Arial, Sans-serif;
+    font-size:20px;
+    line-height:1.25em;
+}
+
+main{
+    outline:4px solid #100911;
+    outline-offset: -4px;
+}
+
+
+h1, h2, h3, h4, h5, h6, .uk-form-label, .uk-tab li, .uk-accordion-title{
+    font-family: Boldonse, Arial, Sans-serif;
+    color:inherit;
+}
+
+.uk-button-link{
+    font-family:Dongle-Bold, Arial, sans-serif;
+    background-color:#100911;
+    color:#e1fabe;
+    padding:4px;
+}
+
+.uk-divider-vertical{
+    border-left-color: #100911 !important;
+}
+
+.uk-input, .uk-textarea{
+    background:transparent;
+    font-family:Dongle-Bold;
+    color: #100911;
+    border:2px solid #100911;
+}
+
+.uk-input:focus, .uk-textarea:focus{
+    color: #e1fabe;
+    font-family:Dongle-Bold;
+    background-color: #100911;
+    border:2px solid #100911;
+}
+
+.uk-card-default{
+    background-color: #e1fabe;
+    color: #100911;
+}
+
 .uk-text-block{
 overflow-wrap:break-word;
+}
+
+.uk-tab li{
+    border:none;
+    font-size:12px;
+}
+
+.uk-tab li a{
+    font-weight:bold;
+    border:none;
+    color: #100911;
+}
+
+.uk-tab li.uk-active a{
+    color: #e1fabe;
+    background-color: #100911;
+}
+
+.uk-accordion-title{
+    background-color:#100911;
+    color:#e1fabe !Important;
+    padding:12px;
+}
+
+.uk-accordion-icon{
+    color: #e1fabe !important;
+}
+
+#main-nav li a{
+    padding-top:12px;
+    padding-bottom:12px;
+    font-size:12px;
+}
+
+#social-nav li a{
+    text-align:right !important;
+}
+
+.uk-switcher, .uk-switcher li{
+    border:none;
+}
+
+.small-tabs li a{
+    font-size:12px;
+    padding-top:4px;
+    padding-bottom:4px;
+}
+
+.uk-form-small{
+    font-size:16px;
 }

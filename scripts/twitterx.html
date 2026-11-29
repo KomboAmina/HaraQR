@@ -8,7 +8,7 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get" class="uk-form-small">
+<form method="get">
 
     <div class="uk-padding">
 
@@ -17,7 +17,7 @@
                 <a class="uk-accordion-title" onclick="generatePostIntent()"><span uk-icon="icon: pencil"></span> Tweet/Post <span uk-accordion-icon></a>
                 <div class="uk-accordion-content">
 
-                    <div uk-grid>
+                    <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
                         <div class="uk-width-1-2">
 
                             <div class="uk-card uk-card-default uk-card-body">
@@ -61,19 +61,19 @@
 
                             <div class="uk-card uk-card-default uk-card-body">
 
-                        <div class="uk-text-block uk-text-bold uk-text-small"
+                        <div class="uk-text-block uk-text-bold "
                          id="dv-post-output"></div>
 
                         <div uk-grid>
                             <div class="uk-width-1-3">
-                                <a href="#test" target="_blank" id="btn-post-post-test" class="uk-text-bold uk-width-1-1" uk-tooltip="Test (opens in new tab)">
-                                    <i uk-icon="icon:link; ratio:0.8"></i>
+                                <a href="#test" target="_blank" id="btn-post-post-test" class="uk-button uk-button-link" uk-tooltip="Test (opens in new tab)">
+                                    <i uk-icon="icon:link; "></i>
                                 </a>
                             </div>
                             <div class="uk-width-1-3"></div>
                             <div class="uk-width-1-3 uk-text-right">
-                                <a href="#copy" id="btn-post-post-copy" onclick="initCopyButton('btn-post-post-copy');" data-val="" class="uk-text-bold" uk-tooltip="Copy to clipboard">
-                                    <i uk-icon="icon:copy; ratio:0.8"></i>
+                                <a href="#copy" id="btn-post-post-copy" onclick="initCopyButton('btn-post-post-copy');" data-val="" class="uk-button uk-button-link" uk-tooltip="Copy to clipboard">
+                                    <i uk-icon="icon:copy; "></i>
                                 </a>   
                             </div>
                         </div>
@@ -89,7 +89,7 @@
                 <a class="uk-accordion-title" href onclick="generateRepostIntent()"><span uk-icon="icon: social"></span> Retweet/Repost <span uk-accordion-icon></a>
                 <div class="uk-accordion-content">
 
-                    <div uk-grid>
+                    <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
 
                         <div class="uk-width-1-2">
 
@@ -101,7 +101,7 @@
 
                                     <input type="number" name="txt-repost-idurl" id="txt-repost-idurl" class="uk-input" placeholder="tweet/post URL or ID" value="2124027531028517045" onkeyup="generateRepostIntent();" required/>
 
-                                    <p class="uk-text-bold uk-text-small">Numerical values only.</p>
+                                    <p class="uk-text-bold ">Numerical values only.</p>
 
                                 </div>
 
@@ -113,19 +113,19 @@
 
                             <div class="uk-card uk-card-default uk-card-body">
 
-                                <div class="uk-text-block uk-text-bold uk-text-small" id="dv-repost-output"></div>
+                                <div class="uk-text-block uk-text-bold " id="dv-repost-output"></div>
 
                                 <div uk-grid>
 
                                     <div class="uk-width-1-2">
-                                        <a href="#test" target="_blank" id="btn-repost-test" class="uk-text-bold uk-width-1-1">
-                                            <i uk-icon="icon: link; ratio:0.8" uk-tooltip="Test (opens in new tab)"></i>
+                                        <a href="#test" target="_blank" id="btn-repost-test" class="uk-button uk-button-link">
+                                            <i uk-icon="icon: link; " uk-tooltip="Test (opens in new tab)"></i>
                                         </a>
                                     </div>
 
                                     <div class="uk-width-1-2 uk-text-right">
-                                        <a href="#copy" id="btn-repost-copy" onclick="initCopyButton('btn-repost-copy');" data-val="" class="uk-text-bold uk-width-1-1" uk-tooltip="Copy to clipboard">
-                                            <i uk-icon="icon: copy; ratio:0.8"></i>
+                                        <a href="#copy" id="btn-repost-copy" onclick="initCopyButton('btn-repost-copy');" data-val="" class="uk-button uk-button-link" uk-tooltip="Copy to clipboard">
+                                            <i uk-icon="icon: copy; "></i>
                                         </a>
                                     </div>
 
@@ -143,7 +143,7 @@
                 <a class="uk-accordion-title" href onclick="generateLikeIntent()"><span uk-icon="icon: heart"></span> Like <span uk-accordion-icon></a>
                 <div class="uk-accordion-content">
 
-                    <div uk-grid>
+                    <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
 
                         <div class="uk-width-1-2">
 
@@ -155,7 +155,7 @@
 
                                     <input type="number" name="txt-like-idurl" id="txt-like-idurl" class="uk-input" placeholder="tweet/post URL or ID" value="2124027531028517045" onkeyup="generateLikeIntent();" required/>
 
-                                    <p class="uk-text-bold uk-text-small">Numerical values only.</p>
+                                    <p class="uk-text-bold ">Numerical values only.</p>
 
                                 </div>
 
@@ -170,22 +170,22 @@
 
                     <div class="uk-margin-small">
 
-                        <div class="uk-text-block uk-text-bold uk-text-small" id="dv-like-output"></div>
+                        <div class="uk-text-block uk-text-bold " id="dv-like-output"></div>
 
                         <div uk-grid>
 
                             <div class="uk-width-1-2">
 
-                                <a href="#test" target="_blank" id="btn-like-test" class="uk-text-bold uk-width-1-1" uk-tooltip="Test (opens in new tab)">
-                                    <i uk-icon="icon: link; ratio:0.8"></i>
+                                <a href="#test" target="_blank" id="btn-like-test" class="uk-button uk-button-link" uk-tooltip="Test (opens in new tab)">
+                                    <i uk-icon="icon: link; "></i>
                                 </a>
 
                             </div>
 
                             <div class="uk-width-1-2 uk-text-right">
 
-                                <a href="#copy" id="btn-like-copy" onclick="initCopyButton('btn-like-copy');" data-val="" class="uk-text-bold uk-width-1-1" uk-tooltip="Copy to clipboard">
-                                    <i uk-icon="icon: copy; ratio:0.8;"></i>
+                                <a href="#copy" id="btn-like-copy" onclick="initCopyButton('btn-like-copy');" data-val="" class="uk-button uk-button-link" uk-tooltip="Copy to clipboard">
+                                    <i uk-icon="icon: copy; ;"></i>
                                 </a>
 
                             </div>
@@ -217,17 +217,17 @@
 
                     <div class="uk-margin-small">
 
-                        <div class="uk-text-block uk-text-bold uk-text-small" id="dv-follow-output"></div>
+                        <div class="uk-text-block uk-text-bold " id="dv-follow-output"></div>
 
                         <div uk-grid>
                             <div class="uk-width-1-3">
-                                 <a href="#test" target="_blank" id="btn-follow-test" class="uk-text-bold uk-width-1-1" uk-tooltip="Test (opens in new tab)">
-                                    <i uk-icon="icon:link; ratio:0.8"></i>
+                                 <a href="#test" target="_blank" id="btn-follow-test" class="uk-button uk-button-link" uk-tooltip="Test (opens in new tab)">
+                                    <i uk-icon="icon:link; "></i>
                                  </a>
                             </div>
                             <div class="uk-width-1-3"></div>
                             <div class="uk-width-1-3 uk-text-right">
-                                <a href="#copy" id="btn-follow-copy" onclick="initCopyButton('btn-follow-copy');" data-val="" class="uk-text-bold uk-width-1-1" uk-tooltip="Copy to clipboard"><i uk-icon="icon:copy; ratio:0.8"></i></a>
+                                <a href="#copy" id="btn-follow-copy" onclick="initCopyButton('btn-follow-copy');" data-val="" class="uk-button uk-button-link" uk-tooltip="Copy to clipboard"><i uk-icon="icon:copy; "></i></a>
                             </div>
                         </div>
 
@@ -239,7 +239,7 @@
             <li id="acc-dm">
                 <a class="uk-accordion-title" href onclick="generateDMIntent()"><span uk-icon="icon: comment"></span> DM <span uk-accordion-icon></a>
                 <div class="uk-accordion-content">
-                    <div uk-grid>
+                    <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
 
                         <div class="uk-width-1-2">
                             <div class="uk-card uk-card-default uk-card-body">
@@ -274,16 +274,16 @@
                                 
                                 <div class="uk-margin-small">
 
-                                    <div class="uk-text-block uk-text-bold uk-text-small" id="dv-dm-output"></div>
+                                    <div class="uk-text-block uk-text-bold" id="dv-dm-output"></div>
 
                                     <div uk-grid>
 
                                         <div class="uk-width-1-2">
-                                            <a href="#test" target="_blank" id="btn-dm-test" class="uk-text-bold uk-width-1-1" uk-tooltip="Test (opens in new tab)"><i uk-icon="icon: link; ratio:0.8"></i></a>
+                                            <a href="#test" target="_blank" id="btn-dm-test" class="uk-button uk-button-link" uk-tooltip="Test (opens in new tab)"><i uk-icon="icon: link; "></i></a>
                                         </div>
 
                                         <div class="uk-width-1-2 uk-text-right">
-                                            <a href="#copy" id="btn-dm-copy" onclick="initCopyButton('btn-dm-copy');" data-val="" class="uk-text-bold uk-width-1-1"><i uk-icon="icon: copy; ratio:0.8"></i></a>
+                                            <a href="#copy" id="btn-dm-copy" onclick="initCopyButton('btn-dm-copy');" data-val="" class="uk-button uk-button-link"><i uk-icon="icon: copy; "></i></a>
                                         </div>
 
                                     </div>

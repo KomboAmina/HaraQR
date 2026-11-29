@@ -6,8 +6,8 @@
 
 <script src="../public/uikit/js/uikit-icons.min.js"></script>
 
-<form method="get" id="fm-whatsapp" class="uk-form-small">
-  <div uk-grid>
+<form method="get" id="fm-whatsapp">
+  <div class="uk-grid-divider uk-child-width-expand@s" uk-grid>
     <div class="uk-width-1-2">
       <div class="uk-card uk-card-default uk-card-body">
         <div class="uk-margin-small">
@@ -49,7 +49,7 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
           <div uk-grid>
             <div class="uk-width-1-1">
 
-              <ul class="uk-tab uk-child-width-expand" 
+              <ul class="uk-tab uk-child-width-expand small-tabs" 
               data-uk-tab="{connect:'#what-tabs'}"
               uk-tab>
                 <li class="uk-active"><a href="#">QR</a></li>
@@ -59,18 +59,18 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
               <div id="what-tabs" class="uk-switcher">
 
                 <li><div class="uk-margin" id="dv-qr"></div>
-                <p class="uk-text-bold uk-text-small">Right-click the QR code to save the image to your device.</p>
+                <p class="uk-text-bold ">Right-click the QR code to save the image to your device.</p>
                 </li>
 
                 <li>
                    <div
-                class="uk-text-block uk-text-bold uk-margin uk-text-small"
+                class="uk-text-block uk-text-bold uk-margin "
                 id="dv-label"
               ></div>
 
               <div class="uk-hidden" id="dv-copy"></div>
 
-              <div class="uk-text-block uk-text-bold" id="dv-link"></div>
+              <div class="uk-text-block uk-text-bold uk-text-large" id="dv-link"></div>
 
               <div uk-grid>
 
@@ -80,7 +80,7 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
                   href="#"
                   id="btn-whatsapp-test"
                   target="_blank"
-                  class="uk-text-bold uk-width-1-1"
+                  class="uk-button uk-button-link"
                   uk-tooltip="Test link (opens in new tab)"
                   ><i uk-icon="icon:link; ratio:0.8"></i></a
                 >
@@ -92,7 +92,7 @@ Generate a WhatsApp chat link with this form. Use the preview to test your outpu
                 <div class="uk-width-1-3 uk-text-right">
                   <a
                   href="#"
-                  class="uk-text-bold"
+                  class="uk-button uk-button-link"
                   id="btn-email-copy"
                   data-val=""
                   onclick="initCopyToClipboard()"

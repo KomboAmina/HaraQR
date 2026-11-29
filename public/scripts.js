@@ -10,9 +10,9 @@ function generateQRCode(givenString, divID, labelID, side=256){
         document.getElementById(labelID).innerHTML="<p class='uk-text-bold'>"+givenString+"</p>";
 
         var qrCode= new QRCode(qrdiv, {
-            text: givenString,/*
-            colorDark: "#110B12",
-            colorLight: "#D9D3C8",*/
+            text: givenString,
+            colorDark: "#100911",
+            colorLight: "#e1fabe",
             width:side,
             height:side
         });
@@ -21,7 +21,7 @@ function generateQRCode(givenString, divID, labelID, side=256){
 
     else{
 
-        document.getElementById(labelID).innerHTML="<p class='uk-text-danger uk-text-bold'>qr code can only generated with less than 7089 characters.</p>";
+        document.getElementById(labelID).innerHTML="<p class='uk-text-danger uk-text-bold'>qr code can hold less than 7090 characters.</p>";
 
     }
 
